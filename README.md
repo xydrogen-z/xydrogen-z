@@ -12,10 +12,7 @@
   <a href="https://github.com/xydrogen-z">
     <img src="https://img.shields.io/badge/GitHub-xydrogen--z-181717?style=for-the-badge&logo=github&logoColor=00FF9C" alt="GitHub" />
   </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Contact-Email-181717?style=for-the-badge&logo=protonmail&logoColor=00FF9C" alt="Email" />
-  </a>
-  <a href="https://discord.com">
+  <a href="https://discord.gg/6FW6bCYKc9">
     <img src="https://img.shields.io/badge/Discord-xydrogen--z-181717?style=for-the-badge&logo=discord&logoColor=00FF9C" alt="Discord" />
   </a>
 </p>
